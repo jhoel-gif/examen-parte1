@@ -1,0 +1,41 @@
+.fondo-color {
+    background-color: #cce5ff; 
+}
+
+
+.boton-bienvenida {
+    background-color: #28a745; 
+    color: white;
+    font-weight: bold;
+}
+.boton-bienvenida:hover, .boton-bienvenida.activo {
+    background-color: #218838;
+    color: white;
+}
+
+.boton-perfil {
+    background-color: #ffc107; 
+    color: black;
+    font-weight: bold;
+}
+.boton-perfil:hover, .boton-perfil.activo {
+    background-color: #e0a800;
+    color: black;
+}
+
+
+.grid-cuadricula {
+    display: grid;
+    grid-template-columns: repeat(5, 40px);
+    grid-template-rows: repeat(5, 40px);
+    gap: 1px;
+}
+.celda {
+    border: 1px solid #333;
+    background-color: #fff;
+}
+.celda.llena {
+    background-color: #2a3e56;
+}
+
+
